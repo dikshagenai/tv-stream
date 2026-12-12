@@ -1,0 +1,30 @@
+name: Sync movies.m3u
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - movies.json
+      - scripts/sync_m3u.py
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/sync_m3u.py
+      - name: Commit updated movies.m3u
+        run: |
+          if [ -n "$(git status --porcelain movies.m3u)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add movies.m3u
+            git commit -m "chore: sync movies.m3u from movies.json"
+            git push
+          fi

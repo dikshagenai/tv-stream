@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.stremingserver" name="Streaming Server" version="1.0.0" provider-name="Deepanshu">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="addon.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en">Stream movies from your GitHub repository</summary>
+    <description lang="en">Shows movie posters, names, and streaming URLs from movies.json on GitHub in exact file order.</description>
+    <platform>all</platform>
+  </extension>
+</addon>
