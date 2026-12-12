@@ -12,8 +12,8 @@ ADDON = xbmcaddon.Addon()
 HANDLE = int(sys.argv[1])
 BASE_URL = sys.argv[0]
 DEFAULT_JSON_URL = (
-    "https://raw.githubusercontent.com/deepanshu-prajapati01/"
-    "streming-server/main/movies.json"
+    "https://raw.githubusercontent.com/dikshagenai/"
+    "tv-stream/main/movies.json"
 )
 
 

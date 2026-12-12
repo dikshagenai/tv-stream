@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <settings>
   <category label="Source">
-    <setting id="json_url" type="text" label="GitHub Raw movies.json URL" default="https://raw.githubusercontent.com/deepanshu-prajapati01/streming-server/main/movies.json"/>
+    <setting id="json_url" type="text" label="GitHub Raw movies.json URL" default="https://raw.githubusercontent.com/dikshagenai/tv-stream/main/movies.json"/>
   </category>
 </settings>
