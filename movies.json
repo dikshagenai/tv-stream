@@ -1,26 +1,8 @@
 [
   {
-    "title": "Big Buck Bunny (HLS)",
-    "poster": "https://peach.blender.org/wp-content/uploads/title_anouncement.jpg",
-    "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
-    "category": "Open Movies"
-  },
-  {
     "title": "Tears of Steel (720p)",
     "poster": "https://mango.blender.org/wp-content/uploads/2013/05/01_thom_celia_bridge.jpg",
-    "url": "https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov",
+    "url": "https://morencius.com/embed/xhzfc50jt0hx",
     "category": "Sci-Fi"
-  },
-  {
-    "title": "Sintel (1080p)",
-    "poster": "https://durian.blender.org/wp-content/uploads/2010/06/05.8b_comp_000272.jpg",
-    "url": "https://download.blender.org/demo/movies/Sintel.2010.1080p.mkv",
-    "category": "Fantasy"
-  },
-  {
-    "title": "Big Buck Bunny Trailer (1080p)",
-    "poster": "https://peach.blender.org/wp-content/uploads/title_anouncement.jpg",
-    "url": "https://download.blender.org/peach/trailer/trailer_1080p.mov",
-    "category": "Trailers"
   }
 ]
